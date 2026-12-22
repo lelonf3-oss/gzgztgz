@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "dev.stairloop.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["MouseMixin", "KeyboardInputMixin"],
+  "injectors": { "defaultRequire": 1 }
+}

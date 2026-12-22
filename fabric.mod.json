@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "stairloop",
+  "version": "${version}",
+  "name": "Stair Loop",
+  "description": "Nahtlos geloopte Treppenhaus-Szene. /start und /stop",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["dev.stairloop.StairLoopMod"],
+    "client": ["dev.stairloop.client.StairLoopClient"]
+  },
+  "mixins": [{ "config": "stairloop.mixins.json", "environment": "client" }],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
